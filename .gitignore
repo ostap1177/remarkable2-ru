@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.pem
+*.key
+xochitl.original
+xochitl.v2
+xochitl.ru-suite
+xochitl.conf
+fallback.languages
+watchdog.log
+persistent/
+dist/

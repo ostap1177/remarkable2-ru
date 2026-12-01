@@ -1,0 +1,31 @@
+name: Publish release
+on:
+  push:
+    branches: [main]
+    paths: ['VERSION']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python3 tools/validate.py
+      - run: python3 tests/test_installer.py
+      - run: python3 tests/test_host_helper.py
+      - run: python3 tools/build_release.py
+      - name: Publish versioned installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(cat VERSION)"
+          gh release create "v${version}" \
+            "dist/remarkable2-ru-v${version}.zip" dist/SHA256SUMS \
+            --target "$GITHUB_SHA" \
+            --title "reMarkable 2 RU v${version}" \
+            --notes-file CHANGELOG.md \
+            --prerelease

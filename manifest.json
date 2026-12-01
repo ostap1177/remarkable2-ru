@@ -1,0 +1,13 @@
+{
+  "firmware": "3.29.1.0",
+  "stock_sha256": "4ab39bdf42503fe8d9e10a31a415b28b9aed6f25bd32788226c02ee23879fd13",
+  "result_sha256": "a593cd0cdccacd68837d807bcd4275a8695d564d1377978e4b9dfb4a72fd78fe",
+  "result_size": 23354920,
+  "delta_bytes": 89,
+  "delta_ranges": 13,
+  "root_keyboard_prefix": "/opt/rm-ru/keys_/",
+  "old_suite_device_test": "passed by user",
+  "only_change_from_tested_suite": "17-byte keyboard folder prefix",
+  "boot_dependencies": "root filesystem and /run only; no /home requirement",
+  "device_test": "Updated builder installed; user reported expected binary and active bootstrap service in reboot-verification step, 2026-12-01"
+}

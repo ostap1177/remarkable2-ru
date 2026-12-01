@@ -1,0 +1,38 @@
+{
+  "inherits": "en_US",
+  "alphabetic": [
+    [
+      { "default": ["ς"], "shifted": ["΅"] },
+      { "default": ["ε", "έ"], "shifted": ["Ε", "Έ"] },
+      { "default": ["ρ"], "shifted": ["Ρ"] },
+      { "default": ["τ"], "shifted": ["Τ"] },
+      { "default": ["υ", "ύ", "ϋ", "ΰ"], "shifted": ["Υ", "Ύ", "Ϋ"] },
+      { "default": ["θ"], "shifted": ["Θ"] },
+      { "default": ["ι", "ί", "ϊ", "ΐ"], "shifted": ["Ι", "Ί", "Ϊ"] },
+      { "default": ["ο", "ό"], "shifted": ["Ο", "Ό"] },
+      { "default": ["π"], "shifted": ["Π"] }
+    ],
+    [
+      { "default": ["α", "ά"], "shifted": ["Α", "Ά"] },
+      { "default": ["σ"], "shifted": ["Σ"] },
+      { "default": ["δ"], "shifted": ["Δ"] },
+      { "default": ["φ"], "shifted": ["Φ"] },
+      { "default": ["γ"], "shifted": ["Γ"] },
+      { "default": ["η", "ή"], "shifted": ["Η", "Ή"] },
+      { "default": ["ξ"], "shifted": ["Ξ"] },
+      { "default": ["κ"], "shifted": ["Κ"] },
+      { "default": ["λ"], "shifted": ["Λ"] }
+    ],
+    [
+      { "special": "shift" },
+      { "default": ["ζ"], "shifted": ["Ζ"] },
+      { "default": ["χ"], "shifted": ["Χ"] },
+      { "default": ["ψ"], "shifted": ["Ψ"] },
+      { "default": ["ω", "ώ"], "shifted": ["Ω", "Ώ"] },
+      { "default": ["β"], "shifted": ["Β"] },
+      { "default": ["ν"], "shifted": ["Ν"] },
+      { "default": ["μ"], "shifted": ["Μ"] },
+      { "special": "backspace", "width": 2 }
+    ]
+  ]
+}

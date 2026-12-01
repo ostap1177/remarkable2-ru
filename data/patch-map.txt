@@ -1,0 +1,13 @@
+164 1 data/patches/000000a4.bin
+168 1 data/patches/000000a8.bin
+813356 1 data/patches/000c692c.bin
+813520 4 data/patches/000c69d0.bin
+20266004 16 data/patches/01353c14.bin
+20535648 2 data/patches/01395960.bin
+20535651 2 data/patches/01395963.bin
+20535656 7 data/patches/01395968.bin
+22980504 9 data/patches/015ea798.bin
+22980514 2 data/patches/015ea7a2.bin
+22980517 42 data/patches/015ea7a5.bin
+22980560 1 data/patches/015ea7d0.bin
+22980562 1 data/patches/015ea7d2.bin

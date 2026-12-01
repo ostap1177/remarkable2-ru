@@ -1,0 +1,37 @@
+{
+  "device_boot_test": "User reported expected binary, mounted runtime and active service in reboot-verification step",
+  "regression": "Old home-after-xochitl ordering cycle reproduced; new root-only bootstrap has no home dependency",
+  "model_tests": [
+    "migration from old cyclic unit with ownership hashes",
+    "deterministic reconstruction by real cp/dd, exact SHA-256",
+    "apply while entire /home directory is absent",
+    "repeat apply idempotent",
+    "confirm enables root-only unit",
+    "manual uninstall restores stock and language settings but preserves updated token",
+    "firmware mismatch does not patch stock",
+    "failed final mount removes own partial layers",
+    "stale watchdog ignored",
+    "unconfirmed trial watchdog restores stock",
+    "reject /opt on another filesystem",
+    "minimal dd model rejecting optional flags, exact result SHA-256",
+    "simulated dd failure appears on stderr with runtime-apply stage and rollback"
+  ],
+  "assets": "All 19 layouts and Russian QM identical to user-confirmed working suite; reconstructed binary differs only by 17-byte keyboard folder prefix",
+  "boot_storage": "282611 bytes of data, small scripts and metadata on root; 23354920-byte generated executable only in /run",
+  "limitations": [
+    "systemctl and mount were simulated on host",
+    "real device reboot remains to be verified",
+    "not a guarantee across firmware updates"
+  ],
+  "device_install_attempt": "Updated sequential builder installed successfully on device",
+  "builder": "Sequential source spans with basic dd if/bs/skip/count and cat; no seek/conv/of options",
+  "device_status_report": {
+    "date": "2026-12-01",
+    "context": "User returned status after instructions to reboot and reconnect",
+    "xochitl_sha256": "a593cd0cdccacd68837d807bcd4275a8695d564d1377978e4b9dfb4a72fd78fe",
+    "runtime": "connected from /run",
+    "autostart": "enabled",
+    "systemd_service": "active",
+    "post_boot_visual_checks": "not separately reported"
+  }
+}

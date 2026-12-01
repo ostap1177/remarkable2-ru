@@ -1,0 +1,20 @@
+name: Validate installer
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python3 tools/validate.py
+      - run: python3 tests/test_installer.py
+      - run: python3 tests/test_host_helper.py
+      - run: python3 tools/build_release.py
